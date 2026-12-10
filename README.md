@@ -10,15 +10,13 @@
 <h2 align="center">👋 ¡Hola! Soy Apueblar</h2>
 
 <p align="center">
-🎓 Estudiante en la Universidad de Oviedo (UniOvi)<br>
-🏫 Egresado del Colegio Corazón de María Gijón (Codema)<br>
-📍 Gijón, Asturias — El mejor lugar<br>
-🔐 Apasionado por la ciberseguridad, criptoactivos y la inteligencia artificial
+🎓 Estudiante de Ingeniería Informática del Software<br>
+🔐 Interesado en la ciberseguridad, la automatización y la inteligencia artificial
 </p>
 
 <p align="center" style="font-size:0;">
   <a href="https://www.linkedin.com/in/alvaropuebla/">
-    <img src="https://img.shields.io/badge/LinkedIn-Álvaro_Puebla%20Ruisánchez-brightgreen?style=plastic" alt="LinkedIn Badge" style="margin:0 5px;">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-brightgreen?style=plastic" alt="LinkedIn Badge" style="margin:0 5px;">
   </a>
   <a href="https://github.com/Apueblar">
     <img src="https://img.shields.io/github/followers/Apueblar?label=Follow&style=plastic&color=brightgreen" alt="GitHub followers" style="margin:0 5px;">
@@ -34,7 +32,7 @@
 - 🎮 **3 en raya reducido**: Versión reducida del clásico juego de 3 en raya en Python.  
 - 🚀 **Deep Space D-6**: Adaptación digital del juego de mesa Deep Space D-6.  
 - 🛳️ **BattleShip**: Recreación en Java del juego de mesa Batalla Naval.  
-- 🧠 **Software Engineering**: Repositorio con proyectos y prácticas de ingeniería de software en UniOvi.
+- 🧠 **Software Engineering**: Repositorio con proyectos y prácticas de ingeniería de software de la carrera.
 
 ---
 
